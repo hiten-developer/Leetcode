@@ -30,6 +30,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/hiten-developer/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/hiten-developer/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/hiten-developer/Leetcode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/hiten-developer/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/hiten-developer/Leetcode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/hiten-developer/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/hiten-developer/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -43,6 +44,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/hiten-developer/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/hiten-developer/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/hiten-developer/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/hiten-developer/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0567-permutation-in-string](https://github.com/hiten-developer/Leetcode/tree/master/0567-permutation-in-string) |
 ## Binary Search
@@ -72,6 +74,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/hiten-developer/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/hiten-developer/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/hiten-developer/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 ## Math
 |  |
@@ -102,6 +105,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/hiten-developer/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/hiten-developer/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -120,4 +124,12 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/hiten-developer/Leetcode/tree/master/0141-linked-list-cycle) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/hiten-developer/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/hiten-developer/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
