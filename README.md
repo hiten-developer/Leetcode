@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/hiten-developer/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/hiten-developer/Leetcode/tree/master/0049-group-anagrams) |
 | [0567-permutation-in-string](https://github.com/hiten-developer/Leetcode/tree/master/0567-permutation-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/hiten-developer/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/hiten-developer/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -25,6 +26,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/hiten-developer/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/hiten-developer/Leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/hiten-developer/Leetcode/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/hiten-developer/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/hiten-developer/Leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/hiten-developer/Leetcode/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/hiten-developer/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -45,6 +47,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/hiten-developer/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/hiten-developer/Leetcode/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/hiten-developer/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/hiten-developer/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/hiten-developer/Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -75,6 +78,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/hiten-developer/Leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/hiten-developer/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/hiten-developer/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/hiten-developer/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
