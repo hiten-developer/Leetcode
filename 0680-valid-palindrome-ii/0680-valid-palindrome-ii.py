@@ -9,7 +9,7 @@ class Solution:
             else:
                 left_skp_res = self.isPalindrome(s,left+1,right)
                 right_skp_res = self.isPalindrome(s,left,right-1)
-                if(left_skp_res == True or right_skp_res == True):
+                if(left_skp_res or right_skp_res):
                     return True
                 else:
                     return False
